@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugins-requests-scryer",
+  "repo_url": "https://github.com/Fabvero/silo-plugins-requests-scryer",
+  "category": "Media Requests & Integrations",
+  "description": "Silo request router plugin for the Scryer media manager",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Fabvero",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Fabvero/silo-plugins-requests-scryer"
+  ]
+}

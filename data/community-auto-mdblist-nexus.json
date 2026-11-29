@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-mdblist-nexus",
+  "repo_url": "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus",
+  "category": "Utility & UI Integrations",
+  "description": "A community plugin for Silo Server that synchronizes your private, unlisted, and public MDBList lists directly into dedicated Silo collections — automatically, accurately, and without ever touching unrelated collections.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "spaceabovethetrees",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/spaceabovethetrees/silo-plugin-mdblist-nexus"
+  ]
+}

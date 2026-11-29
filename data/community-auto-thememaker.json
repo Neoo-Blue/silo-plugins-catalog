@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-thememaker",
+  "repo_url": "https://github.com/Oratorian/silo-plugin-thememaker",
+  "category": "Utility & UI Integrations",
+  "description": "Silo plugin that creates theme music from existing episode intro markers.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Oratorian",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Oratorian/silo-plugin-thememaker"
+  ]
+}
