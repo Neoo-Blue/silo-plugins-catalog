@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-booklookup",
+  "repo_url": "https://github.com/Pedrod86/silo-plugin-booklookup",
+  "category": "Utility & UI Integrations",
+  "description": "silo-plugin-booklookup",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Pedrod86",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Pedrod86/silo-plugin-booklookup"
+  ]
+}
