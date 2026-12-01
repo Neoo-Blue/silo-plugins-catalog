@@ -1,0 +1,13 @@
+{
+  "name": "Pedrod86-silo-plugin-debrid",
+  "repo_url": "https://github.com/Pedrod86/Pedrod86-silo-plugin-debrid",
+  "category": "Utility & UI Integrations",
+  "description": "Torbox alldebrid ",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Pedrod86",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Pedrod86/Pedrod86-silo-plugin-debrid"
+  ]
+}
