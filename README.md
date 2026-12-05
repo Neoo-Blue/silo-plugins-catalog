@@ -160,6 +160,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plex-artwork-sync](https://github.com/BEisem/silo-plex-artwork-sync) | BEisem | Silo plugin that keeps Silo’s posters and collections matching Plex (works great with Kometa) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plex-sign-in](https://github.com/buzzromain/silo-plex-sign-in) | buzzromain | Community Plex Sign-In plugin for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-adult](https://github.com/RXWatcher/silo-plugin-adult) | RXWatcher | Continuum metadata plugin for adult content (ThePornDB, Stash) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-ai](https://github.com/Pedrod86/silo-plugin-ai) | Pedrod86 | Silo Claude ai  | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-aiostreams](https://github.com/drondeseries/silo-plugin-aiostreams) | drondeseries | AIOStreams provider for Silo with stable .strm playback-time resolution, caching, and stream failover | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-app-links](https://github.com/theramindex/silo-plugin-app-links) | theramindex | Generates native deep links and launcher shortcuts for external clients from the Silo dashboard. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 | [silo-plugin-booklookup](https://github.com/Pedrod86/silo-plugin-booklookup) | Pedrod86 | silo-plugin-booklookup | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
