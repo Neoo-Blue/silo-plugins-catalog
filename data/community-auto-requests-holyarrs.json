@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugins-requests-holyarrs",
+  "repo_url": "https://github.com/grtn91/silo-plugins-requests-holyarrs",
+  "category": "Media Requests & Integrations",
+  "description": "Native HolyArrs request router plugin for Silo Server",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "grtn91",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/grtn91/silo-plugins-requests-holyarrs"
+  ]
+}

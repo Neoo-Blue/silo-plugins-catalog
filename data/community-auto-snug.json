@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-snug",
+  "repo_url": "https://github.com/mathieuletyrant/silo-plugin-snug",
+  "category": "Utility & UI Integrations",
+  "description": "No description provided.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "mathieuletyrant",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/mathieuletyrant/silo-plugin-snug"
+  ]
+}
