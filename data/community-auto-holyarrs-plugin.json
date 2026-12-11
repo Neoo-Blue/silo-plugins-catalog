@@ -1,0 +1,13 @@
+{
+  "name": "holyarrs-plugin",
+  "repo_url": "https://github.com/roormonger/holyarrs-plugin",
+  "category": "Media Requests & Integrations",
+  "description": "Silo plugin to connect with Holyarrs",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "roormonger",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/roormonger/holyarrs-plugin"
+  ]
+}
