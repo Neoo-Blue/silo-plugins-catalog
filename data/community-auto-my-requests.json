@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-my-requests",
+  "repo_url": "https://github.com/ccoggle-ui/silo-plugin-my-requests",
+  "category": "Media Requests & Integrations",
+  "description": "Silo plugin: a My Requests page where each profile sees the movies and TV shows it requested, and (optionally) who requested and followed each title.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "ccoggle-ui",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/ccoggle-ui/silo-plugin-my-requests"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-cast-lens",
+  "repo_url": "https://github.com/theskillwithin/silo-plugin-cast-lens",
+  "category": "Utility & UI Integrations",
+  "description": "Silo media server plugin: pause in the web player to see which actors are on screen, with bios and their other titles.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "theskillwithin",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/theskillwithin/silo-plugin-cast-lens"
+  ]
+}

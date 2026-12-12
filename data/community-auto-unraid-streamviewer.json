@@ -1,0 +1,13 @@
+{
+  "name": "unraid-streamviewer",
+  "repo_url": "https://github.com/Lazaros-Chalkidis/unraid-streamviewer",
+  "category": "Utility & UI Integrations",
+  "description": "Media stream monitor plugin for Unraid. Dashboard widget for Plex, Jellyfin, Emby, Tofa and Silo servers.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Lazaros-Chalkidis",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Lazaros-Chalkidis/unraid-streamviewer"
+  ]
+}

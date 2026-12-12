@@ -65,6 +65,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-arrmada](https://github.com/zorcerer/silo-plugin-arrmada) | zorcerer | Silo plugin for Arrmada: sends Silo's requests to Arrmada and scans what Arrmada imports, renames or deletes | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-autoscan-arr](https://github.com/Silo-Server/silo-plugin-autoscan-arr) | Silo-Server | Silo plugin for arr-autoscan | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-dispatcharr](https://github.com/theramindex/silo-plugin-dispatcharr) | theramindex | Silo request plugin that dispatches user movie/TV requests to downstream Radarr and Sonarr media stacks. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
+| [silo-plugin-my-requests](https://github.com/ccoggle-ui/silo-plugin-my-requests) | ccoggle-ui | Silo plugin: a My Requests page where each profile sees the movies and TV shows it requested, and (optionally) who requested and followed each title. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-request-scryer](https://github.com/neilmc78/silo-plugin-request-scryer) | neilmc78 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-sonarr-prefetch](https://github.com/CManson38/silo-plugin-sonarr-prefetch) | CManson38 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-sportarr](https://github.com/brettpetch/silo-plugin-sportarr) | brettpetch | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -167,6 +168,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-app-links](https://github.com/theramindex/silo-plugin-app-links) | theramindex | Generates native deep links and launcher shortcuts for external clients from the Silo dashboard. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 | [silo-plugin-booklookup](https://github.com/Pedrod86/silo-plugin-booklookup) | Pedrod86 | silo-plugin-booklookup | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-boxset-collections](https://github.com/neilmc78/silo-plugin-boxset-collections) | neilmc78 | Automatically creates box sets as collections | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-cast-lens](https://github.com/theskillwithin/silo-plugin-cast-lens) | theskillwithin | Silo media server plugin: pause in the web player to see which actors are on screen, with bios and their other titles. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-duplicata-versions](https://github.com/deejayexe/silo-plugin-duplicata-versions) | deejayexe | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-duplicate-review](https://github.com/deejayexe/silo-plugin-duplicate-review) | deejayexe | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-fanart](https://github.com/Joloxx9/silo-plugin-fanart) | Joloxx9 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -215,6 +217,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [spark-plugins](https://github.com/Joloxx9/spark-plugins) | Joloxx9 | Spark plugin catalog: Silo's maintained plugins plus Spark's own | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [spiritual-calculators](https://github.com/fahimafrit/spiritual-calculators) | fahimafrit | WordPress-based platform for Destiny Matrix, Numerology, and Astrology calculators — custom PHP plugin architecture, SEO content silos, and AI-powered interpretation engine. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [twittersilo](https://github.com/habari-extras/twittersilo) | habari-extras | PLUGIN: Simple Twitter Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [unraid-streamviewer](https://github.com/Lazaros-Chalkidis/unraid-streamviewer) | Lazaros-Chalkidis | Media stream monitor plugin for Unraid. Dashboard widget for Plex, Jellyfin, Emby, Tofa and Silo servers. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [vio-plugins](https://github.com/gurgles-1/vio-plugins) | gurgles-1 | Evan's personal Vio/Silo plugin collection — one catalog for all his plugins | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [wetrakr-silo](https://github.com/wetrakr/wetrakr-silo) | wetrakr | WeTrakr plugin for the Silo media server: two-way sync and scrobbling | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [wp-silo](https://github.com/sharmashivanand/wp-silo) | sharmashivanand | This plugin helps you to establish a well-structured SILO architecture on your WordPress website | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
