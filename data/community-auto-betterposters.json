@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-betterposters",
+  "repo_url": "https://github.com/Panda260/silo-plugin-betterposters",
+  "category": "Utility & UI Integrations",
+  "description": "Styled btttr.cc posters for Silo",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Panda260",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Panda260/silo-plugin-betterposters"
+  ]
+}

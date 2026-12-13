@@ -66,6 +66,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-autoscan-arr](https://github.com/Silo-Server/silo-plugin-autoscan-arr) | Silo-Server | Silo plugin for arr-autoscan | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-dispatcharr](https://github.com/theramindex/silo-plugin-dispatcharr) | theramindex | Silo request plugin that dispatches user movie/TV requests to downstream Radarr and Sonarr media stacks. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 | [silo-plugin-my-requests](https://github.com/ccoggle-ui/silo-plugin-my-requests) | ccoggle-ui | Silo plugin: a My Requests page where each profile sees the movies and TV shows it requested, and (optionally) who requested and followed each title. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-request-lidarr](https://github.com/neilmc78/silo-plugin-request-lidarr) | neilmc78 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-request-scryer](https://github.com/neilmc78/silo-plugin-request-scryer) | neilmc78 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-sonarr-prefetch](https://github.com/CManson38/silo-plugin-sonarr-prefetch) | CManson38 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-sportarr](https://github.com/brettpetch/silo-plugin-sportarr) | brettpetch | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -166,6 +167,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-ai](https://github.com/Pedrod86/silo-plugin-ai) | Pedrod86 | Silo Claude ai  | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-aiostreams](https://github.com/drondeseries/silo-plugin-aiostreams) | drondeseries | AIOStreams provider for Silo with stable .strm playback-time resolution, caching, and stream failover | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-app-links](https://github.com/theramindex/silo-plugin-app-links) | theramindex | Generates native deep links and launcher shortcuts for external clients from the Silo dashboard. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
+| [silo-plugin-audio-musicbrainz](https://github.com/neilmc78/silo-plugin-audio-musicbrainz) | neilmc78 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-betterposters](https://github.com/Panda260/silo-plugin-betterposters) | Panda260 | Styled btttr.cc posters for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-booklookup](https://github.com/Pedrod86/silo-plugin-booklookup) | Pedrod86 | silo-plugin-booklookup | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-boxset-collections](https://github.com/neilmc78/silo-plugin-boxset-collections) | neilmc78 | Automatically creates box sets as collections | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-cast-lens](https://github.com/theskillwithin/silo-plugin-cast-lens) | theskillwithin | Silo media server plugin: pause in the web player to see which actors are on screen, with bios and their other titles. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
