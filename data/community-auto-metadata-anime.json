@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-metadata-anime",
+  "repo_url": "https://github.com/bulderi/silo-plugin-metadata-anime",
+  "category": "Metadata Providers",
+  "description": "Enrichment-only Silo metadata plugin for anime: AniList & optional MAL ratings, ranked tags, animation studios, Romaji aliases, trailers, and artwork.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "bulderi",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/bulderi/silo-plugin-metadata-anime"
+  ]
+}

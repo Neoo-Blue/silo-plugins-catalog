@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-notify",
+  "repo_url": "https://github.com/liquidmonks/silo-plugin-notify",
+  "category": "Notifications & Webhooks",
+  "description": "Notification channel plugin (ntfy, Discord, Pushover, Webhook) for Silo Server (notification_channel.v1)",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "liquidmonks",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/liquidmonks/silo-plugin-notify"
+  ]
+}

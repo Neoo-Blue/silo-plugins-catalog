@@ -27,6 +27,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-aiometadata](https://github.com/drondeseries/silo-plugin-aiometadata) | drondeseries | Standalone Silo metadata provider backed by AIOMetadata | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-local-metadata](https://github.com/theramindex/silo-plugin-local-metadata) | theramindex | Community local metadata parser for reading local NFO files, poster assets, and sidecar media information. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 | [silo-plugin-manga-metadata](https://github.com/RXWatcher/silo-plugin-manga-metadata) | RXWatcher | Community metadata provider plugin for scraping manga titles, chapters, cover images, and descriptions. | 🟢 **Active** | `Silo SDK / Continuum` | ⚠️ Downstream |
+| [silo-plugin-metadata-anime](https://github.com/bulderi/silo-plugin-metadata-anime) | bulderi | Enrichment-only Silo metadata plugin for anime: AniList & optional MAL ratings, ranked tags, animation studios, Romaji aliases, trailers, and artwork. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-metadata-apple](https://github.com/Artic0din/silo-plugin-metadata-apple) | Artic0din | Community Silo metadata provider plugin backed by Apple TV. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-metadata-audiobook](https://github.com/Silo-Server/silo-plugin-metadata-audiobook) | Silo-Server | First-party silo metadata provider for audiobook items (Audnexus / AudiMeta / iTunes / Audible / Storytel). | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-metadata-aura](https://github.com/Artic0din/silo-plugin-metadata-aura) | Artic0din | Community Silo metadata provider plugin backed by AURA. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -110,6 +111,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | Plugin / Name | Developer | Description | Status | Compatibility | Verified |
 | :--- | :--- | :--- | :--- | :--- | :---: |
 | [silo-plugin-discord](https://github.com/thezak48/silo-plugin-discord) | thezak48 | Dispatches webhook notifications to Discord channels for server events like new library content additions or stream activity. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
+| [silo-plugin-notify](https://github.com/liquidmonks/silo-plugin-notify) | liquidmonks | Notification channel plugin (ntfy, Discord, Pushover, Webhook) for Silo Server (notification_channel.v1) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 
 ---
 
