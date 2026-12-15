@@ -1,0 +1,13 @@
+{
+  "name": "unfiltered-audio-silo",
+  "repo_url": "https://github.com/mooncommitsky/unfiltered-audio-silo",
+  "category": "Utility & UI Integrations",
+  "description": "For sound designers and musicians, Unfiltered Audio Silo is the Windows plugin that turns audio into granular textures and spatialized atmospheres for scoring and sound work.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "mooncommitsky",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/mooncommitsky/unfiltered-audio-silo"
+  ]
+}

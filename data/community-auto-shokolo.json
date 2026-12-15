@@ -1,0 +1,13 @@
+{
+  "name": "shokolo",
+  "repo_url": "https://github.com/Ari-03-inc/shokolo",
+  "category": "Utility & UI Integrations",
+  "description": "Silo Shoko Plugin",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Ari-03-inc",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Ari-03-inc/shokolo"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-nuvio-badges",
+  "repo_url": "https://github.com/LukeSkywalker68/silo-plugin-nuvio-badges",
+  "category": "Utility & UI Integrations",
+  "description": "No description provided.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "LukeSkywalker68",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/LukeSkywalker68/silo-plugin-nuvio-badges"
+  ]
+}
