@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-metadata-thesportsdb",
+  "repo_url": "https://github.com/bulderi/silo-plugin-metadata-thesportsdb",
+  "category": "Metadata Providers",
+  "description": "Silo metadata and artwork plugin for TheSportsDB: standalone sporting events as Movies (primary or below TMDB) and optional league Series mode.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "bulderi",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/bulderi/silo-plugin-metadata-thesportsdb"
+  ]
+}
