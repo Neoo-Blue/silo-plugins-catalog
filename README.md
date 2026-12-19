@@ -64,6 +64,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | Plugin / Name | Developer | Description | Status | Compatibility | Verified |
 | :--- | :--- | :--- | :--- | :--- | :---: |
 | [holyarrs-plugin](https://github.com/roormonger/holyarrs-plugin) | roormonger | Silo plugin to connect with Holyarrs | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [holyarrs-requests](https://github.com/roormonger/holyarrs-requests) | roormonger | Plugin to use Holyarrs as request provider in Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-arrmada](https://github.com/zorcerer/silo-plugin-arrmada) | zorcerer | Silo plugin for Arrmada: sends Silo's requests to Arrmada and scans what Arrmada imports, renames or deletes | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-autoscan-arr](https://github.com/Silo-Server/silo-plugin-autoscan-arr) | Silo-Server | Silo plugin for arr-autoscan | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-dispatcharr](https://github.com/theramindex/silo-plugin-dispatcharr) | theramindex | Silo request plugin that dispatches user movie/TV requests to downstream Radarr and Sonarr media stacks. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
@@ -87,8 +88,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 
 | Plugin / Name | Developer | Description | Status | Compatibility | Verified |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| [silo-plugin-livetv](https://github.com/drondeseries/silo-plugin-livetv) | drondeseries | IPTV / M3U live TV portal for Continuum, with XMLTV EPG, channel guide, search, favorites, and auth-gated stream proxy. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-livetv](https://github.com/RXWatcher/silo-plugin-livetv) | RXWatcher | IPTV / M3U live TV portal for Continuum/Silo, featuring XMLTV EPG guides, channel lists, search tools, favorites, and auth-gated streaming proxying. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
+| [silo-plugin-livetv](https://github.com/drondeseries/silo-plugin-livetv) | drondeseries | IPTV / M3U live TV portal for Continuum, with XMLTV EPG, channel guide, search, favorites, and auth-gated stream proxy. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-xtream-library](https://github.com/theramindex/silo-plugin-xtream-library) | theramindex | IPTV library integration that maps Xtream Codes API stream structures directly into Silo Server media catalogs. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 
 ---
@@ -101,8 +102,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-auth-oidc](https://github.com/Pfuenzle/silo-plugin-auth-oidc) | Pfuenzle | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-auth-plex](https://github.com/neilmc78/silo-plugin-auth-plex) | neilmc78 | OIDC auth plugin for Silo-server to allow Plex account sign in | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-guest-pass](https://github.com/RXWatcher/silo-plugin-guest-pass) | RXWatcher | Generates secure guest-access tokens for sharing temporary media playback sessions without creating full accounts. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
-| [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-oidc-login](https://github.com/mandave98/silo-plugin-oidc-login) | mandave98 | Continuum plugin: oidc-login | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-whmcs-login](https://github.com/RXWatcher/silo-plugin-whmcs-login) | RXWatcher | WHMCS login integration to authenticate server clients directly against billing records and subscriptions in WHMCS. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 
 ---

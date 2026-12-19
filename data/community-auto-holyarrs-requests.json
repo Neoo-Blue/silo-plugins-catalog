@@ -1,0 +1,13 @@
+{
+  "name": "holyarrs-requests",
+  "repo_url": "https://github.com/roormonger/holyarrs-requests",
+  "category": "Media Requests & Integrations",
+  "description": "Plugin to use Holyarrs as request provider in Silo",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "roormonger",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/roormonger/holyarrs-requests"
+  ]
+}
