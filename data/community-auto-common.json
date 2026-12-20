@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-common",
+  "repo_url": "https://github.com/poweredbyporkers/silo-plugin-common",
+  "category": "Utility & UI Integrations",
+  "description": "No description provided.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "poweredbyporkers",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/poweredbyporkers/silo-plugin-common"
+  ]
+}

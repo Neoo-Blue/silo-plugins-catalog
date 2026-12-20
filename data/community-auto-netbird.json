@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-netbird",
+  "repo_url": "https://github.com/Panda260/silo-plugin-netbird",
+  "category": "Utility & UI Integrations",
+  "description": "NetBird network access for Silo: reach your server over NetBird without exposing it to the internet",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Panda260",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Panda260/silo-plugin-netbird"
+  ]
+}
