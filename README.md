@@ -114,6 +114,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | :--- | :--- | :--- | :--- | :--- | :---: |
 | [silo-plugin-discord](https://github.com/thezak48/silo-plugin-discord) | thezak48 | Dispatches webhook notifications to Discord channels for server events like new library content additions or stream activity. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 | [silo-plugin-notify](https://github.com/liquidmonks/silo-plugin-notify) | liquidmonks | Notification channel plugin (ntfy, Discord, Pushover, Webhook) for Silo Server (notification_channel.v1) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-tracker-webhook](https://github.com/dancoto/silo-plugin-tracker-webhook) | dancoto | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 
 ---
 

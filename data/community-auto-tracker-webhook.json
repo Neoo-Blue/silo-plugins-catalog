@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-tracker-webhook",
+  "repo_url": "https://github.com/dancoto/silo-plugin-tracker-webhook",
+  "category": "Notifications & Webhooks",
+  "description": "No description provided.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "dancoto",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/dancoto/silo-plugin-tracker-webhook"
+  ]
+}
