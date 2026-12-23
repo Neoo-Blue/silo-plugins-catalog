@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-transcode-notify",
+  "repo_url": "https://github.com/Pedrod86/silo-plugin-transcode-notify",
+  "category": "Notifications & Webhooks",
+  "description": "Check for transcoding streams and stop them ",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Pedrod86",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Pedrod86/silo-plugin-transcode-notify"
+  ]
+}
