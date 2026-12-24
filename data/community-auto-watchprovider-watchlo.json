@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-watchprovider-watchlo",
+  "repo_url": "https://github.com/sahara101/silo-plugin-watchprovider-watchlo",
+  "category": "Utility & UI Integrations",
+  "description": "Silo watch-provider plugin for Watchlo: two-way watch history, watchlist, ratings and resume progress",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "sahara101",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/sahara101/silo-plugin-watchprovider-watchlo"
+  ]
+}

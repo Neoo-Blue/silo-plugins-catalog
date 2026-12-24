@@ -1,0 +1,13 @@
+{
+  "name": "SubsDump-Silo-Plugin",
+  "repo_url": "https://github.com/abidals/SubsDump-Silo-Plugin",
+  "category": "Utility & UI Integrations",
+  "description": "No description provided.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "abidals",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/abidals/SubsDump-Silo-Plugin"
+  ]
+}
