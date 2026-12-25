@@ -1,0 +1,13 @@
+{
+  "name": "klos-plugin-autoscan-arr",
+  "repo_url": "https://github.com/Joloxx9/klos-plugin-autoscan-arr",
+  "category": "Media Requests & Integrations",
+  "description": "Kłos: Kłos plugin for arr-autoscan (fork of Silo-Server/silo-plugin-autoscan-arr)",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Joloxx9",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Joloxx9/klos-plugin-autoscan-arr"
+  ]
+}

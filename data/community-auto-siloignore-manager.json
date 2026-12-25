@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-siloignore-manager",
+  "repo_url": "https://github.com/NightBreedLabs/silo-plugin-siloignore-manager",
+  "category": "Utility & UI Integrations",
+  "description": "Silo plugin that maintains .siloignore files for unsupported folders on shared Emby, Jellyfin, and Plex libraries.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "NightBreedLabs",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/NightBreedLabs/silo-plugin-siloignore-manager"
+  ]
+}

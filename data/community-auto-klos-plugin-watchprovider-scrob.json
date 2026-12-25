@@ -1,0 +1,13 @@
+{
+  "name": "klos-plugin-watchprovider-scrob",
+  "repo_url": "https://github.com/Joloxx9/klos-plugin-watchprovider-scrob",
+  "category": "Utility & UI Integrations",
+  "description": "Kłos: Scrob watch-provider plugin for Kłos (fork of Silo-Community/silo-plugin-watchprovider-scrob)",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Joloxx9",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Joloxx9/klos-plugin-watchprovider-scrob"
+  ]
+}

@@ -65,6 +65,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | :--- | :--- | :--- | :--- | :--- | :---: |
 | [holyarrs-plugin](https://github.com/roormonger/holyarrs-plugin) | roormonger | Silo plugin to connect with Holyarrs | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [holyarrs-requests](https://github.com/roormonger/holyarrs-requests) | roormonger | Plugin to use Holyarrs as request provider in Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [klos-plugin-autoscan-arr](https://github.com/Joloxx9/klos-plugin-autoscan-arr) | Joloxx9 | Kłos: Kłos plugin for arr-autoscan (fork of Silo-Server/silo-plugin-autoscan-arr) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-arrmada](https://github.com/zorcerer/silo-plugin-arrmada) | zorcerer | Silo plugin for Arrmada: sends Silo's requests to Arrmada and scans what Arrmada imports, renames or deletes | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-autoscan-arr](https://github.com/Silo-Server/silo-plugin-autoscan-arr) | Silo-Server | Silo plugin for arr-autoscan | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-dispatcharr](https://github.com/theramindex/silo-plugin-dispatcharr) | theramindex | Silo request plugin that dispatches user movie/TV requests to downstream Radarr and Sonarr media stacks. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
@@ -88,8 +89,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 
 | Plugin / Name | Developer | Description | Status | Compatibility | Verified |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| [silo-plugin-livetv](https://github.com/RXWatcher/silo-plugin-livetv) | RXWatcher | IPTV / M3U live TV portal for Continuum/Silo, featuring XMLTV EPG guides, channel lists, search tools, favorites, and auth-gated streaming proxying. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-livetv](https://github.com/drondeseries/silo-plugin-livetv) | drondeseries | IPTV / M3U live TV portal for Continuum, with XMLTV EPG, channel guide, search, favorites, and auth-gated stream proxy. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-livetv](https://github.com/RXWatcher/silo-plugin-livetv) | RXWatcher | IPTV / M3U live TV portal for Continuum/Silo, featuring XMLTV EPG guides, channel lists, search tools, favorites, and auth-gated streaming proxying. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-xtream-library](https://github.com/theramindex/silo-plugin-xtream-library) | theramindex | IPTV library integration that maps Xtream Codes API stream structures directly into Silo Server media catalogs. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 
 ---
@@ -102,8 +103,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-auth-oidc](https://github.com/Pfuenzle/silo-plugin-auth-oidc) | Pfuenzle | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-auth-plex](https://github.com/neilmc78/silo-plugin-auth-plex) | neilmc78 | OIDC auth plugin for Silo-server to allow Plex account sign in | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-guest-pass](https://github.com/RXWatcher/silo-plugin-guest-pass) | RXWatcher | Generates secure guest-access tokens for sharing temporary media playback sessions without creating full accounts. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
-| [silo-plugin-oidc-login](https://github.com/mandave98/silo-plugin-oidc-login) | mandave98 | Continuum plugin: oidc-login | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
+| [silo-plugin-oidc-login](https://github.com/mandave98/silo-plugin-oidc-login) | mandave98 | Continuum plugin: oidc-login | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-whmcs-login](https://github.com/RXWatcher/silo-plugin-whmcs-login) | RXWatcher | WHMCS login integration to authenticate server clients directly against billing records and subscriptions in WHMCS. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 
 ---
@@ -156,6 +157,10 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [dtg-claude-plugins](https://github.com/daikitigogo/dtg-claude-plugins) | daikitigogo | Claude Code plugin marketplace: runnel (task orchestrator) and silo (atomic knowledge skills) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [flickrsilo](https://github.com/habari/flickrsilo) | habari | Core Plugin Flickr Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [habaribox](https://github.com/habari-extras/habaribox) | habari-extras | PLUGIN: This plugin allows posts to be synced with Dropbox, providing an easy way to edit them anywhere. It also creates a media silo for Dropbox. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [klos-plugin-tailscale](https://github.com/Joloxx9/klos-plugin-tailscale) | Joloxx9 | Kłos: Tailscale plugin for Kłos Media Server (fork of Silo-Community/silo-plugin-tailscale) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [klos-plugin-watchprovider-mdblist](https://github.com/Joloxx9/klos-plugin-watchprovider-mdblist) | Joloxx9 | Kłos: MDBList watch-provider plugin for Kłos (fork of Silo-Server/silo-plugin-watchprovider-mdblist) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [klos-plugin-watchprovider-scrob](https://github.com/Joloxx9/klos-plugin-watchprovider-scrob) | Joloxx9 | Kłos: Scrob watch-provider plugin for Kłos (fork of Silo-Community/silo-plugin-watchprovider-scrob) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [klos-plugin-watchprovider-simkl](https://github.com/Joloxx9/klos-plugin-watchprovider-simkl) | Joloxx9 | Kłos: Simkl watch-provider plugin for Kłos (fork of Silo-Server/silo-plugin-watchprovider-simkl) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [memberra-silo-plugin](https://github.com/MrSynthetic/memberra-silo-plugin) | MrSynthetic | Official Memberra integration plugin for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [nexus-silo-plugin](https://github.com/spaceabovethetrees/nexus-silo-plugin) | spaceabovethetrees | Nexus - Silo Plugin - Sync & Automate for Silo Server - A community plugin for Silo Server that synchronizes your private, unlisted, and public MDBList lists directly into dedicated Silo collections — automatically, accurately, and without ever touching unrelated collections. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [peertube-plugin-siloytube-navigation](https://github.com/TRIALTA/peertube-plugin-siloytube-navigation) | TRIALTA | PeerTube plugin to hide the navigation for several usergroups | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -201,6 +206,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-romm](https://github.com/theramindex/silo-plugin-romm) | theramindex | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-sdk](https://github.com/Silo-Server/silo-plugin-sdk) | Silo-Server | Public Go SDK and protobuf contracts for building Silo plugins. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-shoko](https://github.com/Baine/silo-plugin-shoko) | Baine | Silo plugin that syncs watched state, progress and playback with a Shoko Server library | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-siloignore-manager](https://github.com/NightBreedLabs/silo-plugin-siloignore-manager) | NightBreedLabs | Silo plugin that maintains .siloignore files for unsupported folders on shared Emby, Jellyfin, and Plex libraries. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-snug](https://github.com/mathieuletyrant/silo-plugin-snug) | mathieuletyrant | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-support](https://github.com/RXWatcher/silo-plugin-support) | RXWatcher | Ticketing and utility integration shell providing speedtests, knowledgebase access, and support tickets in-app. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-suricata](https://github.com/deejayexe/silo-plugin-suricata) | deejayexe | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |

@@ -1,0 +1,13 @@
+{
+  "name": "klos-plugin-watchprovider-mdblist",
+  "repo_url": "https://github.com/Joloxx9/klos-plugin-watchprovider-mdblist",
+  "category": "Utility & UI Integrations",
+  "description": "Kłos: MDBList watch-provider plugin for Kłos (fork of Silo-Server/silo-plugin-watchprovider-mdblist)",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Joloxx9",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Joloxx9/klos-plugin-watchprovider-mdblist"
+  ]
+}

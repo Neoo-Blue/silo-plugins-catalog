@@ -1,0 +1,13 @@
+{
+  "name": "klos-plugin-watchprovider-simkl",
+  "repo_url": "https://github.com/Joloxx9/klos-plugin-watchprovider-simkl",
+  "category": "Utility & UI Integrations",
+  "description": "Kłos: Simkl watch-provider plugin for Kłos (fork of Silo-Server/silo-plugin-watchprovider-simkl)",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Joloxx9",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Joloxx9/klos-plugin-watchprovider-simkl"
+  ]
+}
