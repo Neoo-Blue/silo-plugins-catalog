@@ -1,0 +1,13 @@
+{
+  "name": "klos-plugin-watchprovider-floppy",
+  "repo_url": "https://github.com/Joloxx9/klos-plugin-watchprovider-floppy",
+  "category": "Utility & UI Integrations",
+  "description": "Kłos: Floppy watch-provider plugin for Kłos (fork of Silo-Server/silo-plugin-watchprovider-floppy)",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Joloxx9",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Joloxx9/klos-plugin-watchprovider-floppy"
+  ]
+}

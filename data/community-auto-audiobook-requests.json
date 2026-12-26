@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-audiobook-requests",
+  "repo_url": "https://github.com/13shaneo/silo-plugin-audiobook-requests",
+  "category": "Media Requests & Integrations",
+  "description": "No description provided.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "13shaneo",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/13shaneo/silo-plugin-audiobook-requests"
+  ]
+}

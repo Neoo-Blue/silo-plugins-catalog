@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-upgrade-guard",
+  "repo_url": "https://github.com/Panda260/silo-plugin-upgrade-guard",
+  "category": "Utility & UI Integrations",
+  "description": "Silo plugin that holds back Radarr and Sonarr upgrades while someone is watching the file they would replace",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Panda260",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Panda260/silo-plugin-upgrade-guard"
+  ]
+}
