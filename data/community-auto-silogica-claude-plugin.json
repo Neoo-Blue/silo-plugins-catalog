@@ -1,0 +1,13 @@
+{
+  "name": "silogica-claude-plugin",
+  "repo_url": "https://github.com/silogica-ai/silogica-claude-plugin",
+  "category": "Utility & UI Integrations",
+  "description": "Plugin do Silógica para o Claude: conecta o ERP pelo MCP",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "silogica-ai",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/silogica-ai/silogica-claude-plugin"
+  ]
+}
