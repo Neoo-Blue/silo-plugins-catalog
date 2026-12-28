@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-metadata-soundgasm",
+  "repo_url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm",
+  "category": "Metadata Providers",
+  "description": "Soundgasm metadata plugin for Silo",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "gamingeek999",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm"
+  ]
+}

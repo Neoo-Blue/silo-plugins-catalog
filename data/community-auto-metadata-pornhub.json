@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-metadata-pornhub",
+  "repo_url": "https://github.com/gamingeek999/silo-plugin-metadata-pornhub",
+  "category": "Metadata Providers",
+  "description": "Pornhub metadata plugin for the Silo media server",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "gamingeek999",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/gamingeek999/silo-plugin-metadata-pornhub"
+  ]
+}
