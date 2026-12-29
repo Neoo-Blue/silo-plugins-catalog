@@ -1,0 +1,13 @@
+{
+  "name": "book-silo-plugin",
+  "repo_url": "https://github.com/izzseezzs/book-silo-plugin",
+  "category": "Utility & UI Integrations",
+  "description": "No description provided.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "izzseezzs",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/izzseezzs/book-silo-plugin"
+  ]
+}
