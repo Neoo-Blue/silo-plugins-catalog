@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-metadata-redgifs",
+  "repo_url": "https://github.com/gamingeek999/silo-plugin-metadata-redgifs",
+  "category": "Metadata Providers",
+  "description": "RedGifs metadata plugin for Silo",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "gamingeek999",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/gamingeek999/silo-plugin-metadata-redgifs"
+  ]
+}
