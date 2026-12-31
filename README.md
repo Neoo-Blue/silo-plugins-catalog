@@ -93,8 +93,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 
 | Plugin / Name | Developer | Description | Status | Compatibility | Verified |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| [silo-plugin-livetv](https://github.com/drondeseries/silo-plugin-livetv) | drondeseries | IPTV / M3U live TV portal for Continuum, with XMLTV EPG, channel guide, search, favorites, and auth-gated stream proxy. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-livetv](https://github.com/RXWatcher/silo-plugin-livetv) | RXWatcher | IPTV / M3U live TV portal for Continuum/Silo, featuring XMLTV EPG guides, channel lists, search tools, favorites, and auth-gated streaming proxying. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
+| [silo-plugin-livetv](https://github.com/drondeseries/silo-plugin-livetv) | drondeseries | IPTV / M3U live TV portal for Continuum, with XMLTV EPG, channel guide, search, favorites, and auth-gated stream proxy. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-xtream-library](https://github.com/theramindex/silo-plugin-xtream-library) | theramindex | IPTV library integration that maps Xtream Codes API stream structures directly into Silo Server media catalogs. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 
 ---
@@ -107,8 +107,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-auth-oidc](https://github.com/Pfuenzle/silo-plugin-auth-oidc) | Pfuenzle | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-auth-plex](https://github.com/neilmc78/silo-plugin-auth-plex) | neilmc78 | OIDC auth plugin for Silo-server to allow Plex account sign in | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-guest-pass](https://github.com/RXWatcher/silo-plugin-guest-pass) | RXWatcher | Generates secure guest-access tokens for sharing temporary media playback sessions without creating full accounts. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
-| [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-oidc-login](https://github.com/mandave98/silo-plugin-oidc-login) | mandave98 | Continuum plugin: oidc-login | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-whmcs-login](https://github.com/RXWatcher/silo-plugin-whmcs-login) | RXWatcher | WHMCS login integration to authenticate server clients directly against billing records and subscriptions in WHMCS. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 
 ---
@@ -149,6 +149,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [Silo-plugin](https://github.com/BhanuRathore21/Silo-plugin) | BhanuRathore21 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [Silo.Plugin.TopPosters](https://github.com/TOP-Posters/Silo.Plugin.TopPosters) | TOP-Posters | TOP Posters artwork provider for Silo media server (prototype) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [SubsDump-Silo-Plugin](https://github.com/abidals/SubsDump-Silo-Plugin) | abidals | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [TSDB-Open-Plugin](https://github.com/quercusweb/TSDB-Open-Plugin) | quercusweb | TSDB plugin for Jellyfin & Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [apos-silo-plugins](https://github.com/apoapostolov/apos-silo-plugins) | apoapostolov | Apo's Silo plugins monorepo: Trakt watch provider and ComicInfo metadata provider | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [aura-silo-plugin](https://github.com/xmoosex/aura-silo-plugin) | xmoosex | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [bea-silo](https://github.com/BeAPI/bea-silo) | BeAPI | Dev oriented plugin to add silo feature (IN DEVELOPMENT) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -195,6 +196,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-duplicata-versions](https://github.com/deejayexe/silo-plugin-duplicata-versions) | deejayexe | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-duplicate-review](https://github.com/deejayexe/silo-plugin-duplicate-review) | deejayexe | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-fanart](https://github.com/Joloxx9/silo-plugin-fanart) | Joloxx9 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-fankai](https://github.com/Brainwasher06/silo-plugin-fankai) | Brainwasher06 | Métadonnées FanKai pour Silo · FanKai metadata for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-hdhomerun](https://github.com/theramindex/silo-plugin-hdhomerun) | theramindex | Multi-endpoint HDHomeRun Live TV plugin for the Ramindex Silo fork. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-legendasdivx](https://github.com/SomeoneLis/silo-plugin-legendasdivx) | SomeoneLis | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-letterboxd](https://github.com/bulderi/silo-plugin-letterboxd) | bulderi | Silo watch sync plugin: sync a Letterboxd watchlist with Silo (movies only) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -223,6 +225,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-watchprovider-bingers](https://github.com/TOomaAh/silo-plugin-watchprovider-bingers) | TOomaAh | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-watchprovider-floppy](https://github.com/Silo-Server/silo-plugin-watchprovider-floppy) | Silo-Server | Floppy watch-provider plugin for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-watchprovider-mdblist](https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist) | Silo-Server | MDBList watch-provider plugin for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-watchprovider-medialore](https://github.com/xinput/silo-plugin-watchprovider-medialore) | xinput | Silo watch-provider plugin that scrobbles playback to a self-hosted Medialore instance. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-watchprovider-scrob](https://github.com/foux/silo-plugin-watchprovider-scrob) | foux | Silo watch-provider plugin that syncs watch history, progress, ratings and live playback with a self-hosted Scrob instance. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-watchprovider-scrob-local](https://github.com/Joloxx9/silo-plugin-watchprovider-scrob-local) | Joloxx9 | Local build of the Scrob watch provider, tracking stock upstream Silo (plugin SDK v0.24.0) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-watchprovider-simkl](https://github.com/Silo-Server/silo-plugin-watchprovider-simkl) | Silo-Server | Simkl watch-provider plugin for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |

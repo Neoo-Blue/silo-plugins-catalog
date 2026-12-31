@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-watchprovider-medialore",
+  "repo_url": "https://github.com/xinput/silo-plugin-watchprovider-medialore",
+  "category": "Utility & UI Integrations",
+  "description": "Silo watch-provider plugin that scrobbles playback to a self-hosted Medialore instance.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "xinput",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/xinput/silo-plugin-watchprovider-medialore"
+  ]
+}

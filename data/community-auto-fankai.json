@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-fankai",
+  "repo_url": "https://github.com/Brainwasher06/silo-plugin-fankai",
+  "category": "Utility & UI Integrations",
+  "description": "Métadonnées FanKai pour Silo · FanKai metadata for Silo",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "Brainwasher06",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/Brainwasher06/silo-plugin-fankai"
+  ]
+}

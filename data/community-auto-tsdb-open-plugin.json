@@ -1,0 +1,13 @@
+{
+  "name": "TSDB-Open-Plugin",
+  "repo_url": "https://github.com/quercusweb/TSDB-Open-Plugin",
+  "category": "Utility & UI Integrations",
+  "description": "TSDB plugin for Jellyfin & Silo",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "quercusweb",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/quercusweb/TSDB-Open-Plugin"
+  ]
+}
