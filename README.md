@@ -81,6 +81,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-sync-watcharr](https://github.com/mildman1848/silo-plugin-sync-watcharr) | mildman1848 | Silo watch sync provider for two-way watched movie and episode sync with Watcharr | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugins-request-riven](https://github.com/olivertgwalton/silo-plugins-request-riven) | olivertgwalton | Silo request router plugin that integrates content requests with Riven, a Debrid-based media download orchestrator. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 | [silo-plugins-requests-arr](https://github.com/Silo-Community/silo-plugins-requests-arr) | Silo-Community | Approved Silo community request plugin that routes movie and series request calls from the Silo UI directly to Sonarr and Radarr queues. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
+| [silo-plugins-requests-every-arr](https://github.com/grtn91/silo-plugins-requests-every-arr) | grtn91 | One Silo request plugin for Seerr, Radarr, Sonarr and HolyArrs. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugins-requests-holyarrs](https://github.com/grtn91/silo-plugins-requests-holyarrs) | grtn91 | Native HolyArrs request router plugin for Silo Server | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugins-requests-scryer](https://github.com/Fabvero/silo-plugins-requests-scryer) | Fabvero | Silo request router plugin for the Scryer media manager | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugins-requests-seerr](https://github.com/Silo-Community/silo-plugins-requests-seerr) | Silo-Community | Approved Silo community request plugin that routes content requests through a Seerr or Jellyseerr API manager. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
@@ -93,8 +94,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 
 | Plugin / Name | Developer | Description | Status | Compatibility | Verified |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| [silo-plugin-livetv](https://github.com/RXWatcher/silo-plugin-livetv) | RXWatcher | IPTV / M3U live TV portal for Continuum/Silo, featuring XMLTV EPG guides, channel lists, search tools, favorites, and auth-gated streaming proxying. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-livetv](https://github.com/drondeseries/silo-plugin-livetv) | drondeseries | IPTV / M3U live TV portal for Continuum, with XMLTV EPG, channel guide, search, favorites, and auth-gated stream proxy. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-livetv](https://github.com/RXWatcher/silo-plugin-livetv) | RXWatcher | IPTV / M3U live TV portal for Continuum/Silo, featuring XMLTV EPG guides, channel lists, search tools, favorites, and auth-gated streaming proxying. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-xtream-library](https://github.com/theramindex/silo-plugin-xtream-library) | theramindex | IPTV library integration that maps Xtream Codes API stream structures directly into Silo Server media catalogs. | 🟢 **Active** | `Silo SDK (gRPC)` | ✅ Yes |
 
 ---
@@ -107,8 +108,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-auth-oidc](https://github.com/Pfuenzle/silo-plugin-auth-oidc) | Pfuenzle | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-auth-plex](https://github.com/neilmc78/silo-plugin-auth-plex) | neilmc78 | OIDC auth plugin for Silo-server to allow Plex account sign in | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-guest-pass](https://github.com/RXWatcher/silo-plugin-guest-pass) | RXWatcher | Generates secure guest-access tokens for sharing temporary media playback sessions without creating full accounts. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
-| [silo-plugin-oidc-login](https://github.com/mandave98/silo-plugin-oidc-login) | mandave98 | Continuum plugin: oidc-login | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
+| [silo-plugin-oidc-login](https://github.com/mandave98/silo-plugin-oidc-login) | mandave98 | Continuum plugin: oidc-login | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-whmcs-login](https://github.com/RXWatcher/silo-plugin-whmcs-login) | RXWatcher | WHMCS login integration to authenticate server clients directly against billing records and subscriptions in WHMCS. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 
 ---
@@ -180,6 +181,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-aura-plugin](https://github.com/Artic0din/silo-aura-plugin) | Artic0din | Aura artwork for the Silo image picker | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-auto-translate](https://github.com/randrini/silo-auto-translate) | randrini | Silo plugin: auto extract+translate subtitles (FR) from rating webhooks via SubExtractor | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-comic-pages](https://github.com/crowquillx/silo-comic-pages) | crowquillx | Silo plugin that extracts and caches CBR/CBZ comic pages for Aidoku | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-curator-plugin](https://github.com/josepilar/silo-curator-plugin) | josepilar | WIP · Silo plugin for AI-assisted movie collections. Untested with real libraries and live AI providers. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-kometa-sync](https://github.com/BEisem/silo-kometa-sync) | BEisem | Silo plugin that mirrors Kometa posters and Plex collections into Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plex-artwork-sync](https://github.com/BEisem/silo-plex-artwork-sync) | BEisem | Silo plugin that keeps Silo’s posters and collections matching Plex (works great with Kometa) | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plex-sign-in](https://github.com/buzzromain/silo-plex-sign-in) | buzzromain | Community Plex Sign-In plugin for Silo | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |

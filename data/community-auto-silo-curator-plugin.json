@@ -1,0 +1,13 @@
+{
+  "name": "silo-curator-plugin",
+  "repo_url": "https://github.com/josepilar/silo-curator-plugin",
+  "category": "Utility & UI Integrations",
+  "description": "WIP · Silo plugin for AI-assisted movie collections. Untested with real libraries and live AI providers.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "josepilar",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/josepilar/silo-curator-plugin"
+  ]
+}
