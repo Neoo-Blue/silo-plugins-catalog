@@ -1,0 +1,13 @@
+{
+  "name": "silopdf-plugin",
+  "repo_url": "https://github.com/SiloTools/silopdf-plugin",
+  "category": "Utility & UI Integrations",
+  "description": "100% offline local PDF toolkit for Google Antigravity — inspect, strip hidden metadata, merge, split, rotate, watermark, and optimize PDFs locally.",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "SiloTools",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/SiloTools/silopdf-plugin"
+  ]
+}

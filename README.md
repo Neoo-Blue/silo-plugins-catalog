@@ -108,8 +108,8 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-auth-oidc](https://github.com/Pfuenzle/silo-plugin-auth-oidc) | Pfuenzle | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-auth-plex](https://github.com/neilmc78/silo-plugin-auth-plex) | neilmc78 | OIDC auth plugin for Silo-server to allow Plex account sign in | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-guest-pass](https://github.com/RXWatcher/silo-plugin-guest-pass) | RXWatcher | Generates secure guest-access tokens for sharing temporary media playback sessions without creating full accounts. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
-| [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-oidc-login](https://github.com/mandave98/silo-plugin-oidc-login) | mandave98 | Continuum plugin: oidc-login | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-oidc-login](https://github.com/RXWatcher/silo-plugin-oidc-login) | RXWatcher | Authentication plugin enabling Single Sign-On (SSO) via OpenID Connect (OIDC) identity providers (e.g., Authelia, Keycloak, Authentik). | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 | [silo-plugin-whmcs-login](https://github.com/RXWatcher/silo-plugin-whmcs-login) | RXWatcher | WHMCS login integration to authenticate server clients directly against billing records and subscriptions in WHMCS. | 🟢 **Active** | `Silo / Continuum` | ⚠️ Downstream |
 
 ---
@@ -208,6 +208,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-plugin-mdblist-sync](https://github.com/spaceabovethetrees/silo-plugin-mdblist-sync) | spaceabovethetrees | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-mediux](https://github.com/Pukabyte/silo-plugin-mediux) | Pukabyte | Native Mediux artwork provider for Silo with ordered creator priorities and independent season and title-card consistency | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-metadb](https://github.com/RXWatcher/silo-plugin-metadb) | RXWatcher | First-party Silo metadata provider plugin backed by MetaDB. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silo-plugin-miru](https://github.com/hononeko/silo-plugin-miru) | hononeko | Optional Silo companion plugin for Miru: bidirectional issue tracking and real-time event push | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-netbird](https://github.com/Panda260/silo-plugin-netbird) | Panda260 | NetBird network access for Silo: reach your server over NetBird without exposing it to the internet | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-nuvio-badges](https://github.com/LukeSkywalker68/silo-plugin-nuvio-badges) | LukeSkywalker68 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silo-plugin-playback-reporting](https://github.com/Brady3035/silo-plugin-playback-reporting) | Brady3035 | No description provided. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
@@ -246,6 +247,7 @@ Silo Server is an open-source, high-performance, self-hosted media streaming ser
 | [silo-whmcs-module](https://github.com/RXWatcher/silo-whmcs-module) | RXWatcher | WHMCS billing provisioner module to automate creating and managing Silo Server user accounts and server instances. | 🟢 **Active** | `WHMCS Integration` | ✅ Yes |
 | [silogica-claude-plugin](https://github.com/silogica-ai/silogica-claude-plugin) | silogica-ai | Plugin do Silógica para o Claude: conecta o ERP pelo MCP | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silon-plugins](https://github.com/KUWAITNET/silon-plugins) | KUWAITNET | Silon Install agent plugin for Codex, ChatGPT, and Claude | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
+| [silopdf-plugin](https://github.com/SiloTools/silopdf-plugin) | SiloTools | 100% offline local PDF toolkit for Google Antigravity — inspect, strip hidden metadata, merge, split, rotate, watermark, and optimize PDFs locally. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [silotek-plugin-marketplace](https://github.com/JOCOIN94/silotek-plugin-marketplace) | JOCOIN94 | Internal Claude Code plugin marketplace for Silotek workflows. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [smugmug-silo](https://github.com/lildude/smugmug-silo) | lildude | The SmugMug Media Silo plugin implements a Habari silo to access your SmugMug photos making it easy to include images in posts and pages and also upload images directly to SmugMug. | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |
 | [spark-plugins](https://github.com/Joloxx9/spark-plugins) | Joloxx9 | Spark plugin catalog: Silo's maintained plugins plus Spark's own | ⚪ *Unverified* | `Silo SDK (gRPC)` | ❓ No |

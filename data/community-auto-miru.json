@@ -1,0 +1,13 @@
+{
+  "name": "silo-plugin-miru",
+  "repo_url": "https://github.com/hononeko/silo-plugin-miru",
+  "category": "Utility & UI Integrations",
+  "description": "Optional Silo companion plugin for Miru: bidirectional issue tracking and real-time event push",
+  "status": "Unverified",
+  "verified": false,
+  "developer": "hononeko",
+  "compatibility": "Silo SDK (gRPC)",
+  "citations": [
+    "https://github.com/hononeko/silo-plugin-miru"
+  ]
+}
